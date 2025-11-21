@@ -1,0 +1,5 @@
+{
+  "name": "TutorPDF",
+  "description": "An accessible AI-powered PDF tutor that reads documents aloud and explains complex concepts in real-time using Gemini and Text-to-Speech.",
+  "requestFramePermissions": []
+}
